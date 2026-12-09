@@ -1,8 +1,8 @@
 # Smart Campus Parking - Exercise 6 Submission
 
 ## Team Details
-* **Student 1:** [Full Name] | [ID]
-* **Student 2:** [Full Name] | [ID]
+* **Student 1:** [Maor Dalal] | [ID]
+* **Student 2:** [Neta Baron] | [ID]
 * **GitHub Repository:** [https://github.com/MaorDalal/smart-campus-parking-ex6](https://github.com/MaorDalal/smart-campus-parking-ex6)
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
