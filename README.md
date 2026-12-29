@@ -1,5 +1,7 @@
 # Smart Campus Parking - Exercise 6 Submission
 
+[![Tests](https://github.com/MaorDalal/smart-campus-parking-ex6/actions/workflows/tests.yml/badge.svg)](https://github.com/MaorDalal/smart-campus-parking-ex6/actions/workflows/tests.yml)
+
 ## Team Details
 * **Student 1:** [Maor Dalal] | [ID]
 * **Student 2:** [Neta Baron] | [ID]
