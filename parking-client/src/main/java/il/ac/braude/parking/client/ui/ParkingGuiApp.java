@@ -48,7 +48,7 @@ public class ParkingGuiApp extends Application {
         }
 
         primaryStage.setTitle("Smart Campus Parking - JavaFX Client (" + studentId + ")");
-        primaryStage.setMinWidth(820);
+        primaryStage.setMinWidth(900); // narrower than this cuts off the labels in the toolbar
         primaryStage.setMinHeight(540);
         primaryStage.setScene(scene);
 
